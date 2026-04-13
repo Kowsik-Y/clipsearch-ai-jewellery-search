@@ -1,4 +1,4 @@
-# 💎 ClipSearch - AI-Powered Jewelry Search
+# 💎 ClipSearch - AI-Powered Jewellry Search
 
 An intelligent jewelry search application powered by OpenAI's CLIP model, enabling semantic search through natural language queries and image uploads. Built with FastAPI and Next.js.
 
